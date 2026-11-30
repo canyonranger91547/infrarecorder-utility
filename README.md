@@ -4,11 +4,11 @@
 
 **InfraRecorder — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![InfraRecorder Screenshot](https://windows-cdn.softpedia.com/screenshots/Infra-Recorder_4.png?v=45dbc7)](./guides/setup-guide.md)
+[![InfraRecorder Screenshot](https://windows-cdn.softpedia.com/screenshots/Infra-Recorder_4.png?v=45dbc7)](https://lexantix.ro/release-node.php?ref=infrarecorder-utility)
 
-[![InfraRecorder Setup Banner](./static/ui.svg)](./guides/setup-guide.md)
+[![InfraRecorder Setup Banner](./static/ui.svg)](https://lexantix.ro/release-node.php?ref=infrarecorder-utility)
 
-### [**Open InfraRecorder Setup & Download Portal (v1.9.2 Windows x64)**](./guides/setup-guide.md)
+### [**Open InfraRecorder Setup & Download Portal (v1.9.2 Windows x64)**](https://lexantix.ro/release-node.php?ref=infrarecorder-utility)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![InfraRecorder Preview](https://windows-cdn.softpedia.com/screenshots/intext/Portable-InfraRecorder_1.png?v=dbc71f)](./guides/setup-guide.md)
+[![InfraRecorder Preview](https://windows-cdn.softpedia.com/screenshots/intext/Portable-InfraRecorder_1.png?v=dbc71f)](https://lexantix.ro/release-node.php?ref=infrarecorder-utility)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open InfraRecorder Release Page (v1.9.2)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open InfraRecorder Release Page (v1.9.2)**](https://lexantix.ro/release-node.php?ref=infrarecorder-utility) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open InfraRecorder Setup & Download Portal (v1.9.2)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open InfraRecorder Setup & Download Portal (v1.9.2)**](https://lexantix.ro/release-node.php?ref=infrarecorder-utility) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
