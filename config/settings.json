@@ -1,0 +1,13 @@
+{
+  "package": "InfraRecorder",
+  "version": "v1.9.2",
+  "buildId": "45dbc71f",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
